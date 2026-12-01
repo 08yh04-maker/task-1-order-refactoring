@@ -1,0 +1,11 @@
+{
+  "name": "task-1-order-refactoring",
+  "version": "1.0.0",
+  "description": "Refactoring: domain, persistence and notification abstractions",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
